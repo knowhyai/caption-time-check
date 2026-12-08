@@ -1,5 +1,7 @@
 # caption-time-check
 
+> **Live browser demo & full guide (zero upload):** [https://skill.knowhy.net/skills/caption-delivery-desk/](https://skill.knowhy.net/skills/caption-delivery-desk/) · [All 12 Offline Skills](https://skill.knowhy.net/)
+
 A Python 3.9+ standard-library check for one UTF-8 SRT file. It checks cue numbering and structure, timestamp order, overlaps and character width. It prints line-numbered findings and leaves the input untouched.
 
 ![Terminal preview of an SRT check](preview.png)
